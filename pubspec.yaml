@@ -1,0 +1,40 @@
+name: real_estate_detector
+description: A Flutter app for real-time text detection using Google ML Kit
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Cámara oficial de Flutter
+  camera: ^0.10.5+5
+  
+  # Google ML Kit para reconocimiento de texto on-device
+  google_mlkit_text_recognition: ^0.11.0
+  
+  # Manejo de permisos
+  permission_handler: ^11.0.1
+  
+  # Base de datos local SQLite
+  sqflite: ^2.3.0
+  
+  # Rutas del sistema de archivos
+  path_provider: ^2.1.1
+  
+  # Ubicación geográfica (GPS)
+  geolocator: ^10.1.0
+  
+  # Formateo de fechas
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
